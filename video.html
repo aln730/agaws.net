@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Loading...</title>
+<style>
+  body { margin: 0; background: black; overflow: hidden; }
+  video { width: 100vw; height: 100vh; object-fit: cover; }
+</style>
+</head>
+<body>
+<video id="v" src="assets/10000_cheese.mp4" loop></video>
+<script>
+document.addEventListener('keydown', () => {
+  const v = document.getElementById('v');
+  v.muted = false;
+  v.play();
+});
+</script>
+</body>
+</html>
