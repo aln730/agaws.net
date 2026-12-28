@@ -9,8 +9,8 @@
 :root {
     color-scheme: dark light;
     --bg: #161616;
-    --fg: #ffffff;
-    --accent: #ffffff;
+    --fg: #e7e7e7;
+    --accent: #e7e7e7;
 }
 
 @media (prefers-color-scheme: light) {
@@ -197,13 +197,13 @@ a:focus-visible {
 :root {
     color-scheme: dark light;
     --bg: #161616;
-    --fg: #ffffff;
-    --accent: #ffffff;
+    --fg: #e7e7e7;
+    --accent: #e7e7e7;
 }
 
 @media (prefers-color-scheme: light) {
     :root {
-        --bg: #f4f1e8;
+        --bg: #e7e7e7;
         --fg: #1a1a1a;
         --accent: #1a1a1a;
     }
@@ -374,4 +374,38 @@ a:focus-visible {
     height: 63.7%;
     object-fit: cover;
     z-index: 1;
+}
+
+.banner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 16px;
+    padding: 6px 12px;
+    margin-bottom: 32px;
+    border: 4px double var(--fg);
+}
+
+.banner nav {
+    display: flex;
+    gap: 8px;
+}
+
+.banner a {
+    text-decoration: none;
+    padding: 0 6px;
+}
+
+.banner a:hover,
+.banner nav a[aria-current="page"] {
+    background: var(--fg);
+    color: var(--bg);
+}
+
+.projects dt { margin-top: 16px; }
+
+.projects dd {
+    margin: 0;
+    padding-left: 2ch;
+    opacity: 0.75;
 }
